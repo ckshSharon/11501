@@ -43,11 +43,12 @@
 
 ```cpp
 #include <iostream>
+using namespace std;
 
 int main() {
     int days;
     int start;
-    if (!(std::cin >> days >> start)) {
+    if (!(cin >> days >> start)) {
         return 0;
     }
 
@@ -56,17 +57,17 @@ int main() {
     for (int week = 1; week <= 6; ++week) {
         for (int weekday = 1; weekday <= 7; ++weekday) {
             if (weekday > 1) {
-                std::cout << ' ';
+                cout << ' ';
             }
 
             if ((week == 1 && weekday < start) || date > days) {
-                std::cout << 0;
+                cout << 0;
             } else {
-                std::cout << date;
+                cout << date;
                 ++date;
             }
         }
-        std::cout << '\n';
+        cout << '\n';
     }
 }
 ```
