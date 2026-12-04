@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 複習上課觀念 | [課程複習](https://github.com/ckshSharon/11501/tree/Course_Review) | 依主題複習語法、演算法與資料結構。題庫附答案與解析。 |
 | 完成指定作業 | [程式作業](https://github.com/ckshSharon/11501/tree/Homework) | 查看題目、輸入與輸出格式、測資，以及運算思維拆解。 |
-| 做額外練習 | [課後練習](https://github.com/ckshSharon/11501/tree/Practice/README) | 選擇需要加強的主題，練習讀程式、追蹤執行結果或自行實作。(期末考試考題) |
+| 做額外練習 | [課後練習](https://github.com/ckshSharon/11501/tree/Practice/README.md) | 選擇需要加強的主題，練習讀程式、追蹤執行結果或自行實作。(期末考試考題) |
 
 ## 課程主題
 
